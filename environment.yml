@@ -2,7 +2,7 @@ name: 2026-04-15-pyconde-and-pydata-2026-tutorial-array-oriented-programming
 channels:
   - conda-forge
 dependencies:
-  - python==3.14
+  - python>=3.14,<3.15
   - aiohttp>=3.13.5,<4
   - awkward>=2.9.0,<3
   - fsspec>=2026.3.0,<2027

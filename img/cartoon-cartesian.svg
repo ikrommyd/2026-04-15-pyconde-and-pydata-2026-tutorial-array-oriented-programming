@@ -2,23 +2,23 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    width="26.72629mm"
-   height="17.66695mm"
-   viewBox="0 0 26.72629 17.66695"
+   height="13.78255mm"
+   viewBox="0 0 26.72629 13.78255"
    version="1.1"
    id="svg6118"
-   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)"
    sodipodi:docname="cartoon-cartesian.svg"
    inkscape:export-filename="/home/pivarski/irishep/awkward-1.0/docs-img/diagrams/cartoon-cartesian.png"
    inkscape:export-xdpi="380.14999"
-   inkscape:export-ydpi="380.14999"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
+   inkscape:export-ydpi="380.14999">
   <defs
      id="defs6112" />
   <sodipodi:namedview
@@ -29,8 +29,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="5.6"
-     inkscape:cx="71.696429"
-     inkscape:cy="37.589286"
+     inkscape:cx="50.742342"
+     inkscape:cy="23.098504"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -38,12 +38,11 @@
      fit-margin-left="1"
      fit-margin-right="1"
      fit-margin-bottom="1"
-     inkscape:window-width="1693"
-     inkscape:window-height="942"
-     inkscape:window-x="152"
-     inkscape:window-y="101"
-     inkscape:window-maximized="0"
-     inkscape:pagecheckerboard="0" />
+     inkscape:window-width="1359"
+     inkscape:window-height="897"
+     inkscape:window-x="396"
+     inkscape:window-y="59"
+     inkscape:window-maximized="0" />
   <metadata
      id="metadata6115">
     <rdf:RDF>
@@ -52,6 +51,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -59,7 +59,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-79.618998,-119.9148)">
+     transform="translate(-79.618998,-123.7992)">
     <g
        id="g6852-6"
        transform="matrix(0.04772587,0,0,-0.04772587,79.085565,175.93765)">
@@ -614,16 +614,5 @@
            id="tspan6581-9"
            sodipodi:role="line">⊗</tspan></text>
     </g>
-    <text
-       xml:space="preserve"
-       style="font-size:2.33638px;line-height:1.25;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;text-anchor:middle;fill:#0000ff;stroke-width:0.146023"
-       x="92.964333"
-       y="122.6899"
-       id="text6504"><tspan
-         sodipodi:role="line"
-         id="tspan6502"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';fill:#0000ff;stroke-width:0.146023"
-         x="92.964333"
-         y="122.6899">ak.cartesian</tspan></text>
   </g>
 </svg>

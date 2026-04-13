@@ -2,23 +2,23 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="27.083294mm"
-   height="17.666981mm"
-   viewBox="0 0 27.083294 17.66698"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="26.72629mm"
+   height="13.78255mm"
+   viewBox="0 0 26.72629 13.78255"
    version="1.1"
    id="svg6118"
-   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)"
    sodipodi:docname="cartoon-combinations.svg"
    inkscape:export-filename="/home/pivarski/irishep/awkward-1.0/docs-img/diagrams/cartoon-combinations.png"
    inkscape:export-xdpi="380.14999"
-   inkscape:export-ydpi="380.14999"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
+   inkscape:export-ydpi="380.14999">
   <defs
      id="defs6112" />
   <sodipodi:namedview
@@ -29,8 +29,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="7.9195959"
-     inkscape:cx="50.002551"
-     inkscape:cy="37.691317"
+     inkscape:cx="49.337704"
+     inkscape:cy="23.003384"
      inkscape:document-units="mm"
      inkscape:current-layer="g6852-6"
      showgrid="false"
@@ -38,12 +38,11 @@
      fit-margin-left="1"
      fit-margin-right="1"
      fit-margin-bottom="1"
-     inkscape:window-width="1628"
-     inkscape:window-height="1028"
-     inkscape:window-x="2300"
-     inkscape:window-y="199"
-     inkscape:window-maximized="0"
-     inkscape:pagecheckerboard="0" />
+     inkscape:window-width="1359"
+     inkscape:window-height="897"
+     inkscape:window-x="230"
+     inkscape:window-y="81"
+     inkscape:window-maximized="0" />
   <metadata
      id="metadata6115">
     <rdf:RDF>
@@ -52,6 +51,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -59,7 +59,7 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-79.441056,-119.91477)">
+     transform="translate(-79.618998,-123.7992)">
     <g
        id="g6852-6"
        transform="matrix(0.04772587,0,0,-0.04772587,79.085565,175.93765)">
@@ -397,7 +397,7 @@
            id="g1296">
           <text
              xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
              x="307.15771"
              y="-835.33496"
              id="text1290"
@@ -406,7 +406,7 @@
                id="tspan1288"
                x="307.15771"
                y="-835.33496"
-               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241">)</tspan></text>
+               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932">)</tspan></text>
           <text
              xml:space="preserve"
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;line-height:1.25;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
@@ -489,9 +489,9 @@
            id="text1112"
            y="-835.33496"
            x="452.93677"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
            xml:space="preserve"><tspan
-             style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932"
              y="-835.33496"
              x="452.93677"
              id="tspan1110"
@@ -501,7 +501,7 @@
            id="g1254">
           <text
              xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
              x="429.99792"
              y="-835.33496"
              id="text1108"
@@ -510,7 +510,7 @@
                id="tspan1106"
                x="429.99792"
                y="-835.33496"
-               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241">)</tspan></text>
+               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932">)</tspan></text>
           <text
              xml:space="preserve"
              style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;line-height:1.25;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
@@ -528,9 +528,9 @@
              id="text1214"
              y="-835.33496"
              x="369.79324"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
              xml:space="preserve"><tspan
-               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241"
+               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932"
                y="-835.33496"
                x="369.79324"
                id="tspan1212"
@@ -623,9 +623,9 @@
              id="text1044"
              y="-835.33496"
              x="307.15771"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
              xml:space="preserve"><tspan
-               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241"
+               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932"
                y="-835.33496"
                x="307.15771"
                id="tspan1042"
@@ -671,7 +671,7 @@
                style="font-size:48px;text-align:end;text-anchor:end;stroke-width:0.75">[</tspan></text>
           <text
              xml:space="preserve"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.899px;line-height:1.1;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14241"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:121.89877319px;line-height:1.10000002;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:9.14240932"
              x="50.961246"
              y="-835.33496"
              id="text1003"
@@ -680,7 +680,7 @@
                id="tspan1001"
                x="50.961246"
                y="-835.33496"
-               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14241">(</tspan></text>
+               style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans Ultra-Light';stroke-width:9.14240932">(</tspan></text>
         </g>
         <text
            transform="scale(1,-1)"
@@ -719,18 +719,6 @@
              y="-1035.0349"
              style="font-size:48px;stroke-width:0.75">,</tspan></text>
       </g>
-      <text
-         xml:space="preserve"
-         style="font-size:48.9542px;line-height:1.25;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;text-anchor:middle;fill:#0000ff;stroke-width:3.05963"
-         x="294.9151"
-         y="-1115.7004"
-         id="text6504"
-         transform="scale(1,-1)"><tspan
-           sodipodi:role="line"
-           id="tspan6502"
-           style="fill:#0000ff;stroke-width:3.05963"
-           x="294.9151"
-           y="-1115.7004">ak.combinations</tspan></text>
     </g>
   </g>
 </svg>
