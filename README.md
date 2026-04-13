@@ -71,10 +71,6 @@ https://mybinder.org/v2/gh/ikrommyd/2026-04-15-pyconde-and-pydata-2026-tutorial-
 * **1:05‒1:20 (15 min)** Lecture 5: Working with large datasets. Overview of tools for chunking, compression, and labeled arrays: Dask, Zarr, Blosc2, and xarray.
 * **1:20‒1:30 (10 min)** Wrap-up and Q&A.
 
-## Bonus
-
-* Array-oriented puzzles tutorial/exercises inside the `array-oriented-puzzles` directory.
-
 ## Full outline for a 4-hour tutorial
 
 * **0:00‒0:15 (15 min)** Lecture 1: Array-oriented programming and its benefits. Simple and complex (3 body problem) examples of imperative, functional, and array-oriented styles. Speed and memory advantages in Python. What the array-oriented paradigm emphasizes/is good for: interactive analyses of distributions. Path length as a worked example.
