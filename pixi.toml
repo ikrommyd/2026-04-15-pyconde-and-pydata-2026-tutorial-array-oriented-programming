@@ -39,6 +39,8 @@ dask = ">=2026.3.0,<2027"
 zarr = ">=3.1.6,<4"
 python-blosc2 = ">=4.1.2,<5"
 xarray = ">=2026.2.0,<2027"
+graphviz = ">=14.1.2,<15"
+python-graphviz = ">=0.21,<0.22"
 
 [pypi-dependencies]
 jax = ">=0.4.29, <0.10"
